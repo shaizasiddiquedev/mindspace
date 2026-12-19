@@ -5,9 +5,9 @@ A full-stack web application built with a **React + Vite** frontend and a **Node
 ## Project Structure
 
 mindspace/
-├── backend/        # Express API server & database configuration
-├── frontend/       # React (Vite) client application
-├── .gitignore      # Excludes node_modules, .env, local data & backups
+├── backend/       
+├── frontend/       
+├── .gitignore      
 └── README.md
 
 ## Tech Stack
