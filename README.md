@@ -5,6 +5,7 @@ A full-stack web application built with a **React + Vite** frontend and a **Node
 ## Project Structure
 
 mindspace/
+
 ├── backend/       
 ├── frontend/       
 ├── .gitignore      
